@@ -1,0 +1,9 @@
+{
+  "app_name": "Super Bright Flashlight",
+  "package_name": "com.flash.superbright",
+  "category": "flashlight",
+  "source": "play_store",
+  "permissions": ["CAMERA", "RECORD_AUDIO", "ACCESS_FINE_LOCATION"],
+  "special_access": ["draw_over_other_apps"],
+  "notes": "Simple flashlight app asking for unrelated access."
+}

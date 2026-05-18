@@ -1,0 +1,9 @@
+{
+  "app_name": "Trusted Messenger",
+  "package_name": "org.example.messenger",
+  "category": "messaging",
+  "source": "play_store",
+  "permissions": ["READ_CONTACTS", "CAMERA", "RECORD_AUDIO"],
+  "special_access": [],
+  "notes": "Mainstream messenger-style permission profile."
+}

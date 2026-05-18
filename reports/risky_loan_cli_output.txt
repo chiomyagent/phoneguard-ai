@@ -1,0 +1,34 @@
+App: QuickCash APK
+Package: com.quick.cash.loan
+Risk: CRITICAL (100/100)
+
+Red flags:
+- [CRITICAL] High-risk permission combo: contacts + SMS + phone/call logs
+  This combination is commonly abused by scam, loan, and spyware apps to harvest contacts, intercept messages, and map phone activity.
+  Evidence: READ_CALL_LOG, READ_CONTACTS, READ_PHONE_STATE, READ_SMS, RECEIVE_SMS, SEND_SMS, WRITE_CONTACTS
+- [CRITICAL] Special access requested: accessibility service
+  Accessibility Service can read screen content and automate taps.
+  Evidence: accessibility_service
+- [HIGH] Special access requested: draw over other apps
+  Overlay permission can place phishing screens above other apps.
+  Evidence: draw_over_other_apps
+- [HIGH] Special access requested: notification access
+  Notification access can read OTPs and private messages.
+  Evidence: notification_access
+- [HIGH] App installed from unknown source / sideloaded APK
+  Sideloaded APKs bypass normal app-store review. Treat as higher risk unless the developer and checksum are verified.
+  Evidence: unknown_source
+- [MEDIUM] Large permission surface for a high-risk category
+  Apps in this category should keep permission requests minimal. A broad permission list increases privacy exposure.
+  Evidence: ACCESS_FINE_LOCATION, CAMERA, READ_CALL_LOG, READ_CONTACTS, READ_PHONE_STATE, READ_SMS, RECEIVE_SMS, SEND_SMS, WRITE_CONTACTS
+
+Recommended actions:
+- Revoke SMS permissions unless the app's core feature truly requires SMS.
+- Revoke Contacts permissions if the app does not need contact discovery or sync.
+- Revoke Phone/Call Log permissions unless the app is a trusted dialer or carrier tool.
+- Disable Accessibility Service for this app unless it is a trusted assistive tool.
+- Disable 'Display over other apps' to reduce phishing overlay risk.
+- Disable Notification Access if the app does not need to manage notifications.
+- Uninstall the APK if the developer/source cannot be verified, then run Play Protect or a trusted scanner.
+- On MIUI/HyperOS: disable Autostart and restrict background activity for this app.
+- Avoid entering OTPs, wallet seed phrases, or banking credentials while this app is installed.
